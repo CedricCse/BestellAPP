@@ -342,3 +342,34 @@
     color: white;
     margin: 0;
 }
+
+.shop-container .food-section {
+    width: 70%;
+    margin-left: 0;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+@media (max-width: 1024px) {
+    .shop-container .food-section {
+        width: 68%;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .shop-container .food-section {
+        width: 100%;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .food-card {
+        flex-wrap: wrap;
+    }
+
+    .food-image {
+        max-width: 100%;
+    }
+}
