@@ -309,3 +309,6 @@
     cursor: pointer;
 }
 
+.close-basket-button:hover {
+    color: rgba(231, 108, 31, 1);
+}
