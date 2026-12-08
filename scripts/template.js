@@ -91,3 +91,24 @@ function getBasketSummaryTemplate(subtotal, deliveryFee, total) {
 }
 
 
+function getOrderConfirmationTemplate() {
+    return `
+        <div class="order-confirmation">
+
+            <div class="order-success-icon">
+                &#10003;
+            </div>
+
+            <h3>Order successful!</h3>
+
+            <p>Thank you for your order!</p>
+
+            <p>Your basket is now empty.</p>
+
+            <button class="order-button" onclick="closeOrderConfirmation()">
+                Continue shopping
+            </button>
+
+        </div>
+    `;
+}
