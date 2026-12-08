@@ -248,10 +248,3 @@ function saveBasket() {
 }
 
 
-function loadBasket() {
-    let savedBasket = localStorage.getItem('basket');
-
-    if (savedBasket) {
-        basket = JSON.parse(savedBasket);
-    }
-}
