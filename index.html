@@ -1,251 +1,128 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>BestellAPP</title>
 
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="styles/assets.css">
-    <link rel="stylesheet" href="styles/standard.css">
-    <link rel="stylesheet" href="styles/fonts.css">
-    <link rel="stylesheet" href="styles/basket.css">
-    <link rel="stylesheet" href="styles/responsiv.css">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="styles/assets.css" />
+    <link rel="stylesheet" href="styles/standard.css" />
+    <link rel="stylesheet" href="styles/fonts.css" />
+    <link rel="stylesheet" href="styles/basket.css" />
+    <link rel="stylesheet" href="styles/responsiv.css" />
 
-    <script src="script.js" defer></script>
-    <script src="scripts/template.js" defer></script>
     <script src="scripts/db.js" defer></script>
-</head>
-<body>
+    <script src="scripts/template.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+
+  <body onload="init()">
     <header class="header">
-        <div class="header-content">
-            <img class="app" src="./assets/icons/Logo 02.svg" alt="BestellAPP">
-            <img class="menu" src="./assets/icons/menu.svg" alt="Menü">
-        </div>
+      <div class="header-content">
+        <img class="app" src="./assets/icons/Logo 02.svg" alt="BestellAPP" />
+        <img class="menu" src="./assets/icons/menu.svg" alt="Menü" />
+      </div>
     </header>
 
     <section class="main-section">
-        <main>
-            <div class="hero">
-                <img src="./assets/img/hero.png" alt="Burger und Pizza">
-                <img class="burger-logo" src="./assets/icons/Burger-Logo.svg" alt="Burger-Logo">
-            </div>
+      <main>
+        <div class="hero">
+          <img src="./assets/img/hero.png" alt="Burger und Pizza" />
+          <img
+            class="burger-logo"
+            src="./assets/icons/Burger-Logo.svg"
+            alt="Burger-Logo"
+          />
+        </div>
 
-            <div class="burgerhouse">
-            <div class="burgerhouse-title">
-                <h1><span>Burger</span>House</h1>
+        <div class="burgerhouse">
+          <div class="burgerhouse-title">
+            <h1><span>Burger</span>House</h1>
 
             <div class="rating">
-                <img src="./assets/icons/Frame 28.svg" alt="Bewertung">
+              <img src="./assets/icons/Frame 28.svg" alt="Bewertung" />
+            </div>
+          </div>
+
+          <p>The best of Burgers, Pizza, and Greens, all in one great place.</p>
         </div>
-    </div>
-
-    <p>The best of Burgers, Pizza, and Greens, all in one great place.</p>
-
-</div>
-        </main>
+      </main>
     </section>
 
     <section class="restaurant-info">
-        <div class="restaurant-title">
-            <img src="./assets/icons/burger-sanwiches.svg" alt="Burger & Sandwiches Icon">
-            <h2>Burger & Sandwiches</h2>
-        </div>
+      <div class="restaurant-title">
+        <img
+          src="./assets/icons/burger-sanwiches.svg"
+          alt="Burger & Sandwiches Icon"
+        />
+        <h2>Burger & Sandwiches</h2>
+      </div>
     </section>
 
     <div class="shop-container">
-
-    <div class="basket-wrapper">
+      <div class="basket-wrapper">
         <aside class="basket">
-            <h2>Your Basket</h2>
+          <button
+            class="close-basket-button"
+            onclick="closeMobileBasket()"
+            aria-label="Close basket"
+          >
+            &times;
+          </button>
 
-            <div class="empty-basket">
-                <p>
-                    Nothing here yet.<br>
-                    Go ahead and choose something delicious!
-                </p>
+          <h2>Your Basket</h2>
 
-                <img src="./assets/icons/basket.svg" alt="Basket">
-            </div>
+          <div class="empty-basket">
+            <p>
+              Nothing here yet.<br />
+              Go ahead and choose something delicious!
+            </p>
 
-            <div id="basket-content"></div>
+            <img src="./assets/icons/basket.svg" alt="Basket" />
+          </div>
+
+          <div id="basket-content"></div>
         </aside>
-    </div>
+      </div>
 
-    <section class="food-section">
-        <div class="food-card">
-            <img class="food-image" src="./assets/img/black-burger.png" alt="Veggie Mushroom Black Burger">
-        <div class="food-details">
-            <h3>Veggie mushroom black burger</h3>
-            <p>Mixed green salad, Tomatoes, Edamame, Mushrooms</p>
-        </div>
-        <div class="food-order">
-            <span class="food-price">16,90€</span>
-            <button class="basket-button">Add to basket</button>
-        </div>
-        </div>
+      <section class="food-section" id="burger-content"></section>
 
-        <div class="food-card">
-            <img class="food-image" src="./assets/img/all-meat-burger.png" alt="All meat burger">
-        <div class="food-details">
-            <h3>All meat burger</h3>
-            <p>Beef, Bacon, Dill pickles, Smoked cheese, Ketchup, BBQ souse</p>
-        </div>
-        <div class="food-order">
-            <span class="food-price">15,90€</span>
-            <button class="basket-button">Add to basket</button>
-        </div>
-        </div>
-
-        <div class="food-card">
-            <img class="food-image" src="./assets/img/beef-burger.png" alt="Beef red burger">
-        <div class="food-details">
-            <h3>Beef red burger</h3>
-            <p>Beef, Cheese, Tomatoes, Lettuce, Onion</p>
-        </div>
-        <div class="food-order">
-            <span class="food-price">14,90€</span>
-            <button class="basket-button">Add to basket</button>
-        </div>
-        </div>
-
-        <div class="food-card">
-            <img class="food-image" src="./assets/img/chicken-burger.png" alt="Big chicken burger">
-        <div class="food-details">
-            <h3>Big chicken burger</h3>
-            <p>Chicken, Cheese, Tomatoes, Lettuce, Onion, Bell pepper, </p>
-        </div>
-        <div class="food-order">
-            <span class="food-price">15,90€</span>
-            <button class="basket-button">Add to basket</button>
-        </div>
-        </div>
-    </section>
-
-    <section class="pizza-info">
+      <section class="pizza-info">
         <div class="pizza-title">
-            <img src="./assets/icons/Pizza 1.svg" alt="Pizza-Logo">
-            <h2>Pizza (30cm)</h2>
+          <img src="./assets/icons/Pizza 1.svg" alt="Pizza-Logo" />
+          <h2>Pizza (30cm)</h2>
         </div>
-    </section>
+      </section>
 
-    <section class="food-section">
-        <div class="food-card">
-            <img class="food-image" src="./assets/img/Margherita.png" alt="Pizza Margherita">
-        <div class="food-details">
-            <h3>Margherita</h3>
-            <p>Tomato Sauce, Mozzarella</p>
-        </div>
-        <div class="food-order">
-            <span class="food-price">11,90€</span>
-            <button class="basket-button">Add to basket</button>
-        </div>
-        </div>
+      <section class="food-section" id="pizza-content"></section>
 
-        <div class="food-card">
-            <img class="food-image" src="./assets/img/Chorizo.png" alt="Pizza Chorizo">
-        <div class="food-details">
-            <h3>Chorizo</h3>
-            <p>Tomato slices, Mozzarella, Chorizo</p>
-        </div>
-        <div class="food-order">
-            <span class="food-price">13,90€</span>
-            <button class="basket-button">Add to basket</button>
-        </div>
-        </div>
-
-        <div class="food-card">
-            <img class="food-image" src="./assets/img/Funghi.png" alt="Pizza Funghi">
-        <div class="food-details">
-            <h3>Funghi</h3>
-            <p>Red onion, Olives, Button Mushrooms, Mozzarella</p>
-        </div>
-        <div class="food-order">
-            <span class="food-price">12,90€</span>
-            <button class="basket-button">Add to basket</button>
-        </div>
-        </div>
-
-        <div class="food-card">
-            <img class="food-image" src="./assets/img/Quattro.png" alt="Pizza Quattro Formaggi with Chicken">
-        <div class="food-details">
-            <h3>Quattro Formaggi with Chicken</h3>
-            <p>Chicken, Mozzarella, Gorgonzola, Fontina,  Parmigiano Reggiano</p>
-        </div>
-        <div class="food-order">
-            <span class="food-price">15,90€</span>
-            <button class="basket-button">Add to basket</button>
-        </div>
-        </div>
-    </section>
-
-    <section class="salad-info">
+      <section class="salad-info">
         <div class="salad-title">
-            <img src="./assets/icons/Salad 1.svg" alt="Salad-Logo">
-            <h2>Salad</h2>
+          <img src="./assets/icons/Salad 1.svg" alt="Salad-Logo" />
+          <h2>Salad</h2>
         </div>
-    </section>
+      </section>
 
-    <section class="food-section">
-        <div class="food-card">
-            <img class="food-image" src="./assets/img/arugula.png" alt="Warm beef arugula salad">
-        <div class="food-details">
-            <h3>Warm beef arugula salad</h3>
-            <p>Beef, Arugula, Field salad, Greek feta, Cherry tomatoes, Sun-dried Tomatoes, Balsamic-vinegar dressing</p>
-        </div>
-        <div class="food-order">
-            <span class="food-price">16,90€</span>
-            <button class="basket-button">Add to basket</button>
-        </div>
-        </div>
-
-        <div class="food-card">
-            <img class="food-image" src="./assets/img/green.png" alt="Mini green Salad">
-        <div class="food-details">
-            <h3>Mini green Salad</h3>
-            <p>Green salad, Cucumber, Carrots, Parsley, Radishes </p>
-        </div>
-        <div class="food-order">
-            <span class="food-price">7,90€</span>
-            <button class="basket-button">Add to basket</button>
-        </div>
-        </div>
-
-        <div class="food-card">
-            <img class="food-image" src="./assets/img/sea food.png" alt="Green Salad with sea food">
-        <div class="food-details">
-            <h3>Green Salad with sea food</h3>
-            <p>Mixed greens, Cherry tomatoes, Red onion, Mussels, Squid rings, Shrimp, Dijon mustard-lemon dressing with dill</p>
-        </div>
-        <div class="food-order">
-            <span class="food-price">16,90€</span>
-            <button class="basket-button">Add to basket</button>
-        </div>
-        </div>
-
-        <div class="food-card">
-            <img class="food-image" src="./assets/img/vegan.png" alt="Vegan green salad with tofu">
-        <div class="food-details">
-            <h3>Vegan green salad with tofu</h3>
-            <p>Green salad, Cherry tomatoes, Cucumber, Baby spinach, Edamame, Radishes, Bittercress, Tofu, Peanuts</p>
-        </div>
-        <div class="food-order">
-            <span class="food-price">14,90€</span>
-            <button class="basket-button">Add to basket</button>
-        </div>
-        </div>
-    </section>
-
-    </section>
+      <section class="food-section" id="salad-content"></section>
     </div>
 
     <footer class="footer">
-        <div class="footer-content">
-            <p>© 2025 BurgerHouse</p>
-            <a href="#">Imprint</a>
-            <a href="#">Cookie Preferences</a>
-        </div>
+      <div class="footer-content">
+        <p>© 2025 BurgerHouse</p>
+        <a href="#">Imprint</a>
+        <a href="#">Cookie Preferences</a>
+      </div>
     </footer>
 
-</body>
+    <button
+      class="mobile-basket-button"
+      id="mobile-basket-button"
+      onclick="openMobileBasket()"
+    >
+      <img src="./assets/icons/basket.svg" alt="" />
+
+      <span id="mobile-basket-text"> Basket (0) · 0,00€ </span>
+    </button>
+  </body>
 </html>

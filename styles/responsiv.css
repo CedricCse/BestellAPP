@@ -699,3 +699,179 @@
         font-size: 0.8125rem;
     }
 }
+
+@media (max-width: 1024px) {
+
+    .order-button {
+        font-size: 1rem;
+        padding: 10px 12px;
+    }
+
+    .order-confirmation h3 {
+        font-size: 1.5rem;
+    }
+
+    .order-confirmation p {
+        font-size: 1rem;
+    }
+
+    .order-success-icon {
+        width: 65px;
+        height: 65px;
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+
+    body {
+        padding-bottom: 90px;
+    }
+
+    .mobile-basket-button {
+        display: flex;
+    }
+
+    .basket-wrapper {
+        display: none;
+    }
+
+    .basket-wrapper.basket-open {
+        display: flex;
+        position: fixed;
+
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+
+        width: 100%;
+        height: 100dvh;
+
+        justify-content: center;
+        align-items: center;
+
+        background-color: rgba(0, 0, 0, 0.6);
+
+        z-index: 1000;
+    }
+
+    .basket-wrapper.basket-open .basket {
+        position: relative;
+
+        width: calc(100% - 30px);
+        max-width: 500px;
+
+        height: auto;
+        min-height: 400px;
+        max-height: 90dvh;
+
+        padding: 45px 25px 30px;
+
+        border-radius: 25px;
+        overflow-y: auto;
+    }
+
+    .close-basket-button {
+        display: block;
+    }
+
+    .basket-is-open {
+        overflow: hidden;
+    }
+
+    .basket-is-open .mobile-basket-button {
+        display: none;
+    }
+
+    .basket-item h3 {
+        font-size: 1.125rem;
+    }
+
+    .basket-item-info {
+        font-size: 1rem;
+    }
+
+    .basket-summary-row {
+        font-size: 1rem;
+    }
+
+    .basket-total {
+        font-size: 1.25rem;
+    }
+
+    .empty-basket {
+        gap: 30px;
+    }
+
+    .empty-basket p {
+        font-size: 1.125rem;
+    }
+
+    .empty-basket img {
+        width: 90px;
+    }
+}
+
+
+/* ========================================
+   Mobiler Warenkorb - Smartphones
+   ======================================== */
+
+@media (max-width: 480px) {
+
+    .basket-wrapper.basket-open .basket {
+        width: calc(100% - 20px);
+        padding: 45px 20px 25px;
+    }
+
+    .mobile-basket-button {
+        font-size: 1rem;
+        padding: 12px 15px;
+    }
+
+    .basket-amount {
+        gap: 8px;
+    }
+
+    .amount-button {
+        width: 28px;
+        height: 28px;
+    }
+}
+
+
+/* ========================================
+   Mobiler Warenkorb - kleine Smartphones
+   ======================================== */
+
+@media (max-width: 375px) {
+
+    .basket-wrapper.basket-open .basket {
+        padding: 40px 15px 20px;
+    }
+
+    .basket-item h3 {
+        font-size: 1rem;
+    }
+
+    .basket-item-info {
+        font-size: 0.875rem;
+    }
+
+    .basket-amount {
+        gap: 6px;
+    }
+
+    .mobile-basket-button {
+        font-size: 0.9375rem;
+    }
+
+    .basket-summary-row {
+        font-size: 0.9375rem;
+    }
+
+    .basket-total {
+        font-size: 1.125rem;
+    }
+}
