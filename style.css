@@ -375,3 +375,6 @@
     text-decoration: none;
 }
 
+.footer-content a:hover {
+    text-decoration: underline;
+}
