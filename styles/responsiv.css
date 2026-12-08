@@ -1,0 +1,701 @@
+@media (max-width: 1440px) {
+
+    .header-content {
+        padding: 0 40px;
+    }
+
+    .food-section {
+        padding: 40px;
+    }
+
+    .food-image {
+        width: 220px;
+        height: 160px;
+    }
+
+    .food-details h3 {
+        font-size: 1.75rem;
+    }
+
+    .food-details p {
+        font-size: 1.125rem;
+    }
+
+    .food-order {
+        min-width: 130px;
+    }
+
+    .food-price {
+        font-size: 1.5rem;
+    }
+
+    .basket-button {
+        font-size: 1.125rem;
+    }
+
+    .basket {
+        width: 30%;
+        height: 700px;
+        padding: 40px 25px;
+    }
+
+    .empty-basket img {
+        width: 100px;
+    }
+}
+
+@media (max-width: 1200px) {
+
+    .header {
+        height: 110px;
+    }
+
+    .hero {
+        height: 380px;
+    }
+
+    .food-section {
+        padding: 30px;
+    }
+
+    .food-card {
+        gap: 15px;
+        padding: 12px;
+        min-height: 160px;
+    }
+
+    .food-image {
+        width: 180px;
+        height: 140px;
+    }
+
+    .food-details h3 {
+        font-size: 1.5rem;
+    }
+
+    .food-details p {
+        font-size: 1rem;
+    }
+
+    .food-order {
+        min-width: 110px;
+    }
+
+    .food-price {
+        font-size: 1.25rem;
+    }
+
+    .basket-button {
+        font-size: 1rem;
+        padding: 8px 12px;
+    }
+
+    .restaurant-title,
+    .pizza-title,
+    .salad-title {
+        padding-left: 40px;
+    }
+}
+
+@media (max-width: 1024px) {
+
+    .header {
+        height: 100px;
+    }
+
+    .header-content {
+        padding: 0 30px;
+    }
+
+    .app {
+        width: 90px;
+    }
+
+    .menu {
+        width: 55px;
+        height: 55px;
+    }
+
+    .hero {
+        height: 330px;
+    }
+
+    .burger-logo {
+        width: 180px;
+        height: 180px;
+        bottom: -65px;
+    }
+
+    .burgerhouse {
+        padding: 80px 20px 40px;
+    }
+
+    .burgerhouse-title h1 {
+        font-size: 2.5rem;
+    }
+
+    .burgerhouse p {
+        font-size: 1.25rem;
+        padding-bottom: 20px;
+    }
+
+    .restaurant-info,
+    .pizza-info,
+    .salad-info {
+        height: 70px;
+    }
+
+    .restaurant-title,
+    .pizza-title,
+    .salad-title {
+        padding-left: 30px;
+        gap: 15px;
+    }
+
+    .restaurant-title h2,
+    .pizza-title h2,
+    .salad-title h2 {
+        font-size: 2rem;
+    }
+
+    .restaurant-title img {
+        width: 85px;
+        height: 85px;
+        top: -15px;
+    }
+
+    .pizza-title img,
+    .salad-title img {
+        width: 95px;
+        height: 95px;
+    }
+
+    .shop-container .food-section {
+        width: 68%;
+        padding: 25px 20px;
+    }
+
+    .food-card {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .food-image {
+        width: 150px;
+        height: 120px;
+    }
+
+    .food-details {
+        min-width: 0;
+    }
+
+    .food-details h3 {
+        font-size: 1.375rem;
+    }
+
+    .food-details p {
+        font-size: 1rem;
+    }
+
+    .food-order {
+        width: 100%;
+        min-width: 0;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .food-price {
+        font-size: 1.25rem;
+    }
+
+    .basket {
+        width: 32%;
+        height: 600px;
+        padding: 30px 15px;
+    }
+
+    .basket h2 {
+        font-size: 1.75rem;
+    }
+
+    .empty-basket {
+        gap: 40px;
+    }
+
+    .empty-basket p {
+        font-size: 1.125rem;
+    }
+
+    .empty-basket img {
+        width: 80px;
+        height: auto;
+    }
+
+    .footer-content {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        height: 85px;
+    }
+
+    .header-content {
+        padding: 0 25px;
+    }
+
+    .app {
+        width: 80px;
+    }
+
+    .menu {
+        width: 45px;
+        height: 45px;
+    }
+
+    .hero {
+        height: 280px;
+    }
+
+    .burger-logo {
+        width: 150px;
+        height: 150px;
+        bottom: -55px;
+    }
+
+    .burgerhouse {
+        padding: 70px 20px 35px;
+    }
+
+    .burgerhouse-title {
+        gap: 15px;
+    }
+
+    .burgerhouse-title h1 {
+        font-size: 2.25rem;
+    }
+
+    .burgerhouse p {
+        font-size: 1.125rem;
+        margin-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    .rating {
+        font-size: 0.875rem;
+    }
+
+    .restaurant-info,
+    .pizza-info,
+    .salad-info {
+        height: 65px;
+    }
+
+    .restaurant-title,
+    .pizza-title,
+    .salad-title {
+        padding-left: 20px;
+        gap: 15px;
+    }
+
+    .restaurant-title h2,
+    .pizza-title h2,
+    .salad-title h2 {
+        font-size: 1.75rem;
+    }
+
+    .restaurant-title img {
+        width: 75px;
+        height: 75px;
+        top: -12px;
+    }
+
+    .pizza-title img,
+    .salad-title img {
+        width: 85px;
+        height: 85px;
+    }
+
+    .shop-container .food-section {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    .food-card {
+        flex-wrap: nowrap;
+        gap: 15px;
+        padding: 12px;
+        min-height: 150px;
+    }
+
+    .food-image {
+        width: 170px;
+        height: 130px;
+        max-width: 100%;
+    }
+
+    .food-details {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .food-details h3 {
+        font-size: 1.5rem;
+    }
+
+    .food-details p {
+        font-size: 1rem;
+    }
+
+    .food-order {
+        width: auto;
+        flex-direction: column;
+        align-items: flex-end;
+        min-width: 110px;
+    }
+
+    .food-price {
+        font-size: 1.25rem;
+    }
+
+    .basket-button {
+        font-size: 1rem;
+    }
+
+    .basket-wrapper {
+        display: none;
+    }
+
+    .footer {
+        padding: 30px 15px;
+    }
+
+    .footer-content {
+        gap: 20px;
+        font-size: 0.875rem;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .header {
+        height: 75px;
+    }
+
+    .header-content {
+        padding: 0 20px;
+    }
+
+    .app {
+        width: 70px;
+    }
+
+    .menu {
+        width: 40px;
+        height: 40px;
+    }
+
+    .hero {
+        height: 240px;
+    }
+
+    .burger-logo {
+        width: 130px;
+        height: 130px;
+        bottom: -45px;
+    }
+
+    .burgerhouse {
+        padding: 60px 15px 30px;
+    }
+
+    .burgerhouse-title h1 {
+        font-size: 2rem;
+    }
+
+    .burgerhouse-title {
+        gap: 10px;
+    }
+
+    .burgerhouse p {
+        font-size: 1rem;
+    }
+
+    .restaurant-title h2,
+    .pizza-title h2,
+    .salad-title h2 {
+        font-size: 1.5rem;
+    }
+
+    .shop-container .food-section {
+        padding: 20px 15px;
+    }
+
+    .food-card {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .food-image {
+        width: 140px;
+        height: 120px;
+    }
+
+    .food-details h3 {
+        font-size: 1.25rem;
+    }
+
+    .food-details p {
+        font-size: 0.9375rem;
+    }
+
+    .food-order {
+        width: 100%;
+        min-width: 0;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .food-price {
+        font-size: 1.25rem;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .header {
+        height: 65px;
+    }
+
+    .header-content {
+        padding: 0 15px;
+    }
+
+    .app {
+        width: 65px;
+    }
+
+    .menu {
+        width: 35px;
+        height: 35px;
+    }
+
+    .hero {
+        height: 200px;
+    }
+
+    .burger-logo {
+        width: 115px;
+        height: 115px;
+        bottom: -40px;
+    }
+
+    .burgerhouse {
+        padding: 55px 15px 25px;
+    }
+
+    .burgerhouse-title {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .burgerhouse-title h1 {
+        font-size: 1.875rem;
+    }
+
+    .burgerhouse p {
+        font-size: 1rem;
+        margin-top: 15px;
+    }
+
+    .rating {
+        font-size: 0.75rem;
+        padding: 4px 6px;
+    }
+
+    .restaurant-info,
+    .pizza-info,
+    .salad-info {
+        height: 55px;
+    }
+
+    .restaurant-title,
+    .pizza-title,
+    .salad-title {
+        padding-left: 15px;
+        gap: 10px;
+    }
+
+    .restaurant-title h2,
+    .pizza-title h2,
+    .salad-title h2 {
+        font-size: 1.375rem;
+    }
+
+    .restaurant-title img {
+        width: 60px;
+        height: 60px;
+        top: -10px;
+    }
+
+    .pizza-title img,
+    .salad-title img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .shop-container .food-section {
+        padding: 20px 12px;
+    }
+
+    .food-card {
+        padding: 10px;
+        gap: 10px;
+        border-radius: 15px;
+        margin-bottom: 15px;
+        min-height: auto;
+    }
+
+    .food-card:last-child {
+        margin-bottom: 20px;
+    }
+
+    .food-image {
+        width: 115px;
+        height: 105px;
+        border-radius: 10px;
+    }
+
+    .food-details h3 {
+        font-size: 1.125rem;
+        margin-bottom: 5px;
+    }
+
+    .food-details p {
+        font-size: 0.875rem;
+    }
+
+    .food-price {
+        font-size: 1.125rem;
+    }
+
+    .basket-button {
+        font-size: 0.875rem;
+        padding: 6px 12px;
+    }
+
+    .footer {
+        padding: 25px 15px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 375px) {
+
+    .header {
+        height: 60px;
+    }
+
+    .header-content {
+        padding: 0 12px;
+    }
+
+    .app {
+        width: 60px;
+    }
+
+    .menu {
+        width: 30px;
+        height: 30px;
+    }
+
+    .hero {
+        height: 170px;
+    }
+
+    .burger-logo {
+        width: 100px;
+        height: 100px;
+        bottom: -35px;
+    }
+
+    .burgerhouse {
+        padding: 50px 10px 20px;
+    }
+
+    .burgerhouse-title h1 {
+        font-size: 1.625rem;
+    }
+
+    .burgerhouse p {
+        font-size: 0.875rem;
+    }
+
+    .restaurant-title,
+    .pizza-title,
+    .salad-title {
+        padding-left: 10px;
+        gap: 8px;
+    }
+
+    .restaurant-title h2,
+    .pizza-title h2,
+    .salad-title h2 {
+        font-size: 1.25rem;
+    }
+
+    .restaurant-title img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .pizza-title img,
+    .salad-title img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .shop-container .food-section {
+        padding: 15px 10px;
+    }
+
+    .food-card {
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .food-image {
+        width: 95px;
+        height: 95px;
+    }
+
+    .food-details h3 {
+        font-size: 1rem;
+    }
+
+    .food-details p {
+        font-size: 0.8125rem;
+    }
+
+    .food-price {
+        font-size: 1rem;
+    }
+
+    .basket-button {
+        font-size: 0.8125rem;
+        padding: 6px 10px;
+    }
+
+    .footer-content {
+        font-size: 0.8125rem;
+    }
+}
