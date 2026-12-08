@@ -94,4 +94,3 @@ let salads = [
 ];
 
 
-let basket = [];
