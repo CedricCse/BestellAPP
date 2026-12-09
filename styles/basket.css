@@ -312,3 +312,60 @@
 .close-basket-button:hover {
     color: rgba(231, 108, 31, 1);
 }
+
+.mobile-nav,
+.mobile-category {
+    display: none;
+}
+
+.mobile-nav button,
+.mobile-nav a {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 25%;
+    min-height: 48px;
+
+    background: transparent;
+    border: 0;
+    color: #FCE9DD;
+
+    cursor: pointer;
+}
+
+.mobile-nav button:disabled {
+    cursor: default;
+}
+
+.mobile-nav svg {
+    width: 24px;
+    height: 24px;
+}
+
+.mobile-basket-text {
+    position: absolute;
+
+    width: 1px;
+    height: 1px;
+
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.mobile-basket-count {
+    position: absolute;
+    top: 2px;
+    left: calc(50% + 6px);
+
+    background: #E76C1F;
+    color: white;
+
+    border-radius: 20px;
+    padding: 0 5px;
+
+    font-size: 0.75rem;
+}
