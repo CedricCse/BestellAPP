@@ -1,8 +1,3 @@
-Vollständige responsiv.css
-/* ========================================
-   Desktop bis 1440px
-   ======================================== */
-
 @media (max-width: 1440px) {
 
     .header-content {
@@ -48,11 +43,6 @@ Vollständige responsiv.css
         width: 100px;
     }
 }
-
-
-/* ========================================
-   Desktop bis 1200px
-   ======================================== */
 
 @media (max-width: 1200px) {
 
@@ -106,11 +96,6 @@ Vollständige responsiv.css
         padding-left: 40px;
     }
 }
-
-
-/* ========================================
-   Kleine Desktops und Tablets bis 1024px
-   ======================================== */
 
 @media (max-width: 1024px) {
 
@@ -264,11 +249,6 @@ Vollständige responsiv.css
     }
 }
 
-
-/* ========================================
-   Mobile Ansicht bis 768px
-   ======================================== */
-
 @media (max-width: 768px) {
 
     body {
@@ -294,9 +274,6 @@ Vollständige responsiv.css
         display: none;
     }
 
-
-    /* Hero */
-
     .hero {
         width: calc(100% - 32px);
         max-width: 480px;
@@ -315,9 +292,6 @@ Vollständige responsiv.css
         height: 140px;
         bottom: -65px;
     }
-
-
-    /* Restaurantinformationen */
 
     .burgerhouse {
         padding: 85px 20px 55px;
@@ -352,9 +326,6 @@ Vollständige responsiv.css
 
         text-align: center;
     }
-
-
-    /* Kategorien */
 
     .restaurant-info,
     .pizza-info,
@@ -402,9 +373,6 @@ Vollständige responsiv.css
         display: inline;
     }
 
-
-    /* Produktkarten */
-
     .shop-container .food-section {
         width: 100%;
         padding: 25px 20px;
@@ -435,9 +403,6 @@ Vollständige responsiv.css
         align-items: flex-end;
     }
 
-
-    /* Mobile Navigation */
-
     .mobile-nav {
         display: flex;
 
@@ -462,9 +427,6 @@ Vollständige responsiv.css
     .mobile-basket-button {
         display: none;
     }
-
-
-    /* Mobiler Warenkorb */
 
     .basket-wrapper {
         display: none;
@@ -542,9 +504,6 @@ Vollständige responsiv.css
         width: 90px;
     }
 
-
-    /* Footer */
-
     .footer {
         padding: 30px 15px;
     }
@@ -555,11 +514,6 @@ Vollständige responsiv.css
         flex-wrap: wrap;
     }
 }
-
-
-/* ========================================
-   Smartphones bis 600px
-   ======================================== */
 
 @media (max-width: 600px) {
 
@@ -595,14 +549,7 @@ Vollständige responsiv.css
     }
 }
 
-
-/* ========================================
-   Smartphones bis 480px
-   ======================================== */
-
 @media (max-width: 480px) {
-
-    /* Header */
 
     .header {
         height: 78px;
@@ -611,9 +558,6 @@ Vollständige responsiv.css
     .app {
         width: 76px;
     }
-
-
-    /* Hero */
 
     .hero {
         margin: 18px auto 0;
@@ -632,9 +576,6 @@ Vollständige responsiv.css
         height: 145px;
         bottom: -72px;
     }
-
-
-    /* Restaurantinformationen */
 
     .burgerhouse {
         padding: 90px 20px 65px;
@@ -664,9 +605,6 @@ Vollständige responsiv.css
         max-width: 320px;
     }
 
-
-    /* Kategorien */
-
     .restaurant-info,
     .pizza-info,
     .salad-info {
@@ -686,9 +624,6 @@ Vollständige responsiv.css
     .salad-title h2 {
         font-size: 1.375rem;
     }
-
-
-    /* Produktkarten */
 
     .shop-container .food-section {
         padding: 20px 12px;
@@ -732,9 +667,6 @@ Vollständige responsiv.css
         padding: 6px 12px;
     }
 
-
-    /* Mobile Navigation */
-
     .mobile-nav {
         padding: 2px 8px calc(2px + env(safe-area-inset-bottom));
     }
@@ -748,9 +680,6 @@ Vollständige responsiv.css
         width: 22px;
         height: 22px;
     }
-
-
-    /* Mobiler Warenkorb */
 
     .basket-wrapper.basket-open .basket {
         width: calc(100% - 20px);
@@ -766,9 +695,6 @@ Vollständige responsiv.css
         height: 28px;
     }
 
-
-    /* Footer */
-
     .footer {
         padding: 25px 15px;
     }
@@ -779,14 +705,7 @@ Vollständige responsiv.css
     }
 }
 
-
-/* ========================================
-   Kleine Smartphones bis 375px
-   ======================================== */
-
 @media (max-width: 375px) {
-
-    /* Produktkarten */
 
     .shop-container .food-section {
         padding: 15px 10px;
@@ -818,9 +737,6 @@ Vollständige responsiv.css
         padding: 6px 10px;
     }
 
-
-    /* Mobiler Warenkorb */
-
     .basket-wrapper.basket-open .basket {
         padding: 40px 15px 20px;
     }
@@ -844,9 +760,6 @@ Vollständige responsiv.css
     .basket-total {
         font-size: 1.125rem;
     }
-
-
-    /* Footer */
 
     .footer-content {
         font-size: 0.8125rem;
