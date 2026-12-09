@@ -33,6 +33,7 @@ function getBasketTemplate(food) {
                 <div class="basket-amount">
 
                     <button class="amount-button"
+                        aria-label="Decrease amount"
                         onclick="decreaseAmount(${food.id})">
                         −
                     </button>
@@ -40,6 +41,7 @@ function getBasketTemplate(food) {
                     <span>${food.amount}</span>
 
                     <button class="amount-button"
+                        aria-label="Increase amount"
                         onclick="increaseAmount(${food.id})">
                         +
                     </button>
