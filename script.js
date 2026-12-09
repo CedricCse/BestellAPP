@@ -11,34 +11,27 @@ function init() {
 
 
 function renderBurgers() {
-    let burgerRef = document.getElementById('burger-content');
-
-    burgerRef.innerHTML = "";
-
-    for (let index = 0; index < burgers.length; index++) {
-        burgerRef.innerHTML += getFoodTemplate(burgers[index]);
-    }
+    renderFoods('burger-content', burgers);
 }
 
 
 function renderPizzas() {
-    let pizzaRef = document.getElementById('pizza-content');
-
-    pizzaRef.innerHTML = "";
-
-    for (let index = 0; index < pizzas.length; index++) {
-        pizzaRef.innerHTML += getFoodTemplate(pizzas[index]);
-    }
+    renderFoods('pizza-content', pizzas);
 }
 
 
 function renderSalads() {
-    let saladRef = document.getElementById('salad-content');
+    renderFoods('salad-content', salads);
+}
 
-    saladRef.innerHTML = "";
 
-    for (let index = 0; index < salads.length; index++) {
-        saladRef.innerHTML += getFoodTemplate(salads[index]);
+function renderFoods(contentId, foods) {
+    let contentRef = document.getElementById(contentId);
+
+    contentRef.innerHTML = "";
+
+    for (let index = 0; index < foods.length; index++) {
+        contentRef.innerHTML += getFoodTemplate(foods[index]);
     }
 }
 
@@ -199,6 +192,7 @@ function closeOrderConfirmation() {
     closeMobileBasket();
 }
 
+
 function openMobileBasket() {
     let basketWrapperRef = document.querySelector('.basket-wrapper');
 
@@ -228,9 +222,18 @@ function calculateBasketAmount() {
 
 function updateMobileBasket() {
     let mobileBasketRef = document.getElementById('mobile-basket-text');
+    let countRef = document.getElementById('mobile-basket-count');
 
     let amount = calculateBasketAmount();
     let total = calculateTotal();
+
+    countRef.textContent = amount;
+    countRef.hidden = amount === 0;
+
+    document.getElementById('mobile-basket-button').setAttribute(
+        'aria-label',
+        `Open basket (${amount}) · ${formatPrice(total)}`
+    );
 
     mobileBasketRef.innerHTML =
         `Basket (${amount}) · ${formatPrice(total)}`;
@@ -243,15 +246,49 @@ window.addEventListener('resize', function () {
     }
 });
 
+
 function saveBasket() {
-    localStorage.setItem('basket', JSON.stringify(basket));
+    try {
+        localStorage.setItem('basket', JSON.stringify(basket));
+    } catch (error) {
+        console.warn('Basket could not be saved.', error);
+    }
 }
 
 
 function loadBasket() {
-    let savedBasket = localStorage.getItem('basket');
+    try {
+        let savedBasket = JSON.parse(localStorage.getItem('basket'));
 
-    if (savedBasket) {
-        basket = JSON.parse(savedBasket);
+        if (!Array.isArray(savedBasket)) {
+            return;
+        }
+
+        let allFoods = [...burgers, ...pizzas, ...salads];
+
+        basket = [];
+
+        for (let item of savedBasket) {
+
+            if (!item || !Number.isSafeInteger(item.amount) || item.amount <= 0) {
+                continue;
+            }
+
+            let food = allFoods.find(food => food.id === item.id);
+
+            if (food && !basket.some(entry => entry.id === food.id)) {
+                basket.push({
+                    id: food.id,
+                    name: food.name,
+                    price: food.price,
+                    amount: item.amount
+                });
+            }
+        }
+
+    } catch (error) {
+        basket = [];
+
+        console.warn('Basket could not be loaded.', error);
     }
 }
