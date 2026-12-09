@@ -1,3 +1,8 @@
+Vollständige responsiv.css
+/* ========================================
+   Desktop bis 1440px
+   ======================================== */
+
 @media (max-width: 1440px) {
 
     .header-content {
@@ -43,6 +48,11 @@
         width: 100px;
     }
 }
+
+
+/* ========================================
+   Desktop bis 1200px
+   ======================================== */
 
 @media (max-width: 1200px) {
 
@@ -97,6 +107,10 @@
     }
 }
 
+
+/* ========================================
+   Kleine Desktops und Tablets bis 1024px
+   ======================================== */
 
 @media (max-width: 1024px) {
 
@@ -194,20 +208,13 @@
         font-size: 1.375rem;
     }
 
-    .food-details p {
-        font-size: 1rem;
-    }
-
     .food-order {
         width: 100%;
         min-width: 0;
+
         flex-direction: row;
         align-items: center;
         justify-content: space-between;
-    }
-
-    .food-price {
-        font-size: 1.25rem;
     }
 
     .basket {
@@ -257,11 +264,19 @@
     }
 }
 
+
+/* ========================================
+   Mobile Ansicht bis 768px
+   ======================================== */
+
 @media (max-width: 768px) {
 
     body {
         padding-bottom: calc(64px + env(safe-area-inset-bottom));
     }
+
+
+    /* Header */
 
     .header {
         height: 68px;
@@ -278,6 +293,9 @@
     .header .menu {
         display: none;
     }
+
+
+    /* Hero */
 
     .hero {
         width: calc(100% - 32px);
@@ -297,6 +315,9 @@
         height: 140px;
         bottom: -65px;
     }
+
+
+    /* Restaurantinformationen */
 
     .burgerhouse {
         padding: 85px 20px 55px;
@@ -325,10 +346,15 @@
     .burgerhouse p {
         font-size: 1.125rem;
         max-width: 340px;
+
         margin: 0;
         padding: 0;
+
         text-align: center;
     }
+
+
+    /* Kategorien */
 
     .restaurant-info,
     .pizza-info,
@@ -376,6 +402,9 @@
         display: inline;
     }
 
+
+    /* Produktkarten */
+
     .shop-container .food-section {
         width: 100%;
         padding: 25px 20px;
@@ -394,32 +423,20 @@
         max-width: 100%;
     }
 
-    .food-details {
-        min-width: 0;
-    }
-
     .food-details h3 {
         font-size: 1.5rem;
     }
 
-    .food-details p {
-        font-size: 1rem;
-    }
-
     .food-order {
         width: auto;
+        min-width: 110px;
+
         flex-direction: column;
         align-items: flex-end;
-        min-width: 110px;
     }
 
-    .food-price {
-        font-size: 1.25rem;
-    }
 
-    .basket-button {
-        font-size: 1rem;
-    }
+    /* Mobile Navigation */
 
     .mobile-nav {
         display: flex;
@@ -521,13 +538,12 @@
         gap: 30px;
     }
 
-    .empty-basket p {
-        font-size: 1.125rem;
-    }
-
     .empty-basket img {
         width: 90px;
     }
+
+
+    /* Footer */
 
     .footer {
         padding: 30px 15px;
@@ -539,6 +555,11 @@
         flex-wrap: wrap;
     }
 }
+
+
+/* ========================================
+   Smartphones bis 600px
+   ======================================== */
 
 @media (max-width: 600px) {
 
@@ -572,17 +593,102 @@
         justify-content: space-between;
         align-items: center;
     }
-
-    .food-price {
-        font-size: 1.25rem;
-    }
 }
+
+
+/* ========================================
+   Smartphones bis 480px
+   ======================================== */
 
 @media (max-width: 480px) {
 
+    /* Header */
+
+    .header {
+        height: 78px;
+    }
+
+    .app {
+        width: 76px;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        margin: 18px auto 0;
+    }
+
+    .hero > img:first-child {
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+        object-position: 25% center;
+    }
+
+    .burger-logo {
+        width: 145px;
+        height: 145px;
+        bottom: -72px;
+    }
+
+
+    /* Restaurantinformationen */
+
+    .burgerhouse {
+        padding: 90px 20px 65px;
+    }
+
     .burgerhouse-title {
         flex-wrap: wrap;
+        gap: 2px;
     }
+
+    .burgerhouse-title h1 {
+        font-size: 2.375rem;
+        line-height: 1.1;
+    }
+
+    .rating {
+        padding: 2px 4px;
+    }
+
+    .rating img {
+        width: 80px;
+    }
+
+    .burgerhouse p {
+        font-weight: 400;
+        line-height: 1.3;
+        max-width: 320px;
+    }
+
+
+    /* Kategorien */
+
+    .restaurant-info,
+    .pizza-info,
+    .salad-info {
+        height: 48px;
+    }
+
+    .restaurant-title img,
+    .pizza-title img,
+    .salad-title img {
+        width: 52px;
+        height: 52px;
+        top: -32px;
+    }
+
+    .restaurant-title h2,
+    .pizza-title h2,
+    .salad-title h2 {
+        font-size: 1.375rem;
+    }
+
+
+    /* Produktkarten */
 
     .shop-container .food-section {
         padding: 20px 12px;
@@ -626,6 +732,26 @@
         padding: 6px 12px;
     }
 
+
+    /* Mobile Navigation */
+
+    .mobile-nav {
+        padding: 2px 8px calc(2px + env(safe-area-inset-bottom));
+    }
+
+    .mobile-nav button,
+    .mobile-nav a {
+        min-height: 44px;
+    }
+
+    .mobile-nav svg {
+        width: 22px;
+        height: 22px;
+    }
+
+
+    /* Mobiler Warenkorb */
+
     .basket-wrapper.basket-open .basket {
         width: calc(100% - 20px);
         padding: 45px 20px 25px;
@@ -640,6 +766,9 @@
         height: 28px;
     }
 
+
+    /* Footer */
+
     .footer {
         padding: 25px 15px;
     }
@@ -650,32 +779,20 @@
     }
 }
 
+
+/* ========================================
+   Kleine Smartphones bis 375px
+   ======================================== */
+
 @media (max-width: 375px) {
 
-    .burger-logo {
-        width: 120px;
-        height: 120px;
-        bottom: -55px;
-    }
-
-    .burgerhouse {
-        padding-top: 72px;
-    }
-
-    .burgerhouse-title h1 {
-        font-size: 1.875rem;
-    }
-
-    .burgerhouse p {
-        font-size: 1rem;
-    }
+    /* Produktkarten */
 
     .shop-container .food-section {
         padding: 15px 10px;
     }
 
     .food-card {
-        padding: 10px;
         gap: 8px;
     }
 
@@ -701,6 +818,9 @@
         padding: 6px 10px;
     }
 
+
+    /* Mobiler Warenkorb */
+
     .basket-wrapper.basket-open .basket {
         padding: 40px 15px 20px;
     }
@@ -725,159 +845,10 @@
         font-size: 1.125rem;
     }
 
+
+    /* Footer */
+
     .footer-content {
         font-size: 0.8125rem;
-    }
-}
-
-@media (max-width: 480px) {
-
-    .burgerhouse-title {
-        gap: 5px;
-    }
-
-    .rating {
-        padding: 2px 4px;
-    }
-
-    .rating img {
-        width: 85px;
-        height: auto;
-    }
-
-    .burgerhouse-title h1 {
-        font-size: 1.875rem;
-        line-height: 1.2;
-    }
-
-    .burgerhouse p {
-        font-size: 1rem;
-        font-weight: 400;
-        line-height: 1.3;
-        max-width: 300px;
-    }
-
-    .restaurant-title img,
-    .pizza-title img,
-    .salad-title img {
-        width: 52px;
-        height: 52px;
-        top: -32px;
-    }
-
-    .restaurant-info,
-    .pizza-info,
-    .salad-info {
-        height: 48px;
-    }
-
-    .restaurant-title h2,
-    .pizza-title h2,
-    .salad-title h2 {
-        font-size: 1.375rem;
-    }
-
-    .mobile-nav {
-        padding: 2px 8px;
-        padding-bottom: calc(2px + env(safe-area-inset-bottom));
-    }
-
-    .mobile-nav button,
-    .mobile-nav a {
-        min-height: 44px;
-    }
-
-    .mobile-nav svg {
-        width: 22px;
-        height: 22px;
-    }
-}
-
-@media (max-width: 480px) {
-
-    .header {
-        height: 78px;
-    }
-
-    .header-content {
-        padding: 0 16px;
-    }
-
-    .app {
-        width: 76px;
-    }
-
-    .hero {
-        width: calc(100% - 32px);
-        height: auto;
-        aspect-ratio: 1 / 1;
-
-        margin: 18px auto 0;
-    }
-
-    .hero > img:first-child {
-        width: 100%;
-        height: 100%;
-
-        object-fit: cover;
-        object-position: 25% center;
-
-        border-radius: 12px;
-    }
-
-    .burger-logo {
-        width: 145px;
-        height: 145px;
-        bottom: -65px;
-    }
-
-    .burgerhouse {
-        padding: 85px 20px 65px;
-    }
-
-    .burgerhouse-title {
-        gap: 5px;
-    }
-
-    .burgerhouse-title h1 {
-        font-size: 2.25rem;
-        line-height: 1.2;
-    }
-
-    .rating img {
-        width: 80px;
-        height: auto;
-    }
-
-    .burgerhouse p {
-        font-size: 1.125rem;
-        font-weight: 400;
-        line-height: 1.3;
-        max-width: 320px;
-    }
-}
-
-@media (max-width: 480px) {
-
-    .burger-logo {
-        bottom: -72px;
-    }
-
-    .burgerhouse {
-        padding: 90px 20px 65px;
-    }
-
-    .burgerhouse-title {
-        gap: 2px;
-    }
-
-    .burgerhouse-title h1 {
-        font-size: 2.375rem;
-        line-height: 1.1;
-    }
-
-    .burgerhouse p {
-        font-size: 1.125rem;
-        line-height: 1.3;
     }
 }
