@@ -1,6 +1,7 @@
 function getFoodTemplate(food) {
     return `
         <div class="food-card">
+
             <img class="food-image" src="${food.image}" alt="${food.name}">
 
             <div class="food-details">
@@ -9,6 +10,7 @@ function getFoodTemplate(food) {
             </div>
 
             <div class="food-order">
+
                 <span class="food-price">
                     ${formatPrice(food.price)}
                 </span>
@@ -16,7 +18,9 @@ function getFoodTemplate(food) {
                 <button class="basket-button" onclick="addToBasket(${food.id})">
                     Add to basket
                 </button>
+
             </div>
+
         </div>
     `;
 }
