@@ -856,3 +856,28 @@
         max-width: 320px;
     }
 }
+
+@media (max-width: 480px) {
+
+    .burger-logo {
+        bottom: -72px;
+    }
+
+    .burgerhouse {
+        padding: 90px 20px 65px;
+    }
+
+    .burgerhouse-title {
+        gap: 2px;
+    }
+
+    .burgerhouse-title h1 {
+        font-size: 2.375rem;
+        line-height: 1.1;
+    }
+
+    .burgerhouse p {
+        font-size: 1.125rem;
+        line-height: 1.3;
+    }
+}
