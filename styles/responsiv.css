@@ -772,3 +772,19 @@
     .basket-total { padding-top: 5px; }
     .order-button { margin-top: 5px; padding: 5px 10px; }
 }
+
+@media (max-width: 768px) {
+    body {
+        padding-bottom: calc(64px + env(safe-area-inset-bottom));
+    }
+
+    .mobile-nav {
+        bottom: 0;
+        height: calc(64px + env(safe-area-inset-bottom));
+        background-color: #333333;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        padding-bottom: env(safe-area-inset-bottom);
+    }
+}
