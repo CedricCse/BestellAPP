@@ -1,4 +1,5 @@
 const deliveryFee = 4.99;
+let orderConfirmed = false;
 
 function init() {
     loadBasket();
@@ -29,6 +30,7 @@ function findFood(id) {
 }
 
 function addToBasket(id) {
+    if (orderConfirmed) closeOrderConfirmation();
     let food = findFood(id);
     if (!food) return;
     let existingFood = basket.find(item => item.id === id);
@@ -120,26 +122,31 @@ function placeOrder() {
 }
 
 function showOrderConfirmation() {
-    if (window.innerWidth <= 768) {
-        toggleMobileBasket(false);
-        document.getElementById('order-overlay').innerHTML =
-            getMobileConfirmationTemplate();
-        document.getElementById('order-overlay').classList.add('active');
-        document.body.classList.add('basket-is-open');
-    } else {
-        document.querySelector('.empty-basket').style.display = 'none';
-        document.getElementById('basket-content').innerHTML =
-            getOrderConfirmationTemplate();
-    }
+    orderConfirmed = true;
+    let mobile = window.innerWidth <= 768;
+    let overlay = document.getElementById('order-overlay');
+    toggleMobileBasket(false);
+    renderBasket();
+    overlay.classList.toggle('active', mobile);
+    document.body.classList.toggle('order-is-open', mobile);
+    let target = mobile ? overlay : document.getElementById('basket-content');
+    if (!mobile) document.querySelector('.empty-basket').style.display = 'none';
+    overlay.innerHTML = '';
+    target.innerHTML = getOrderConfirmationTemplate();
 }
 
 function closeOrderConfirmation() {
-    document.getElementById('order-overlay').classList.remove('active');
+    orderConfirmed = false;
+    let overlay = document.getElementById('order-overlay');
+    overlay.classList.remove('active');
+    overlay.innerHTML = '';
+    document.body.classList.remove('order-is-open');
     renderBasket();
     toggleMobileBasket(false);
 }
 
 function toggleMobileBasket(isOpen) {
+    if (isOpen && orderConfirmed) closeOrderConfirmation();
     let basketWrapperRef = document.querySelector('.basket-wrapper');
     basketWrapperRef.classList.toggle('basket-open', isOpen);
     document.body.classList.toggle('basket-is-open', isOpen);
@@ -165,7 +172,12 @@ function updateMobileBasket() {
 }
 
 function checkWindowSize() {
-    if (window.innerWidth > 768) toggleMobileBasket(false);
+    let mobile = window.innerWidth <= 768;
+    let overlay = document.getElementById('order-overlay');
+    if (orderConfirmed && overlay.classList.contains('active') !== mobile) {
+        showOrderConfirmation();
+    }
+    if (!mobile) toggleMobileBasket(false);
 }
 
 function saveBasket() {
@@ -195,3 +207,4 @@ function restoreBasketItem(item) {
         createBasketFood(food, item.amount);
     }
 }
+
