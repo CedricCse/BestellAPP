@@ -100,33 +100,10 @@ function getBasketSummaryTemplate(subtotal, deliveryFee, total) {
 function getOrderConfirmationTemplate() {
     return `
         <div class="order-confirmation">
-
-            <div class="order-success-icon">
-                &#10003;
-            </div>
-
-            <h3>Order successful!</h3>
-
-            <p>Thank you for your order!</p>
-
-            <p>Your basket is now empty.</p>
-
-            <button class="order-button" onclick="closeOrderConfirmation()">
-                Continue shopping
-            </button>
-
-        </div>
-    `;
-}
-
-function getMobileConfirmationTemplate() {
-    return `
-        <div class="mobile-confirmation" role="dialog" aria-modal="true">
-            <button class="confirmation-close"
-                onclick="closeOrderConfirmation()">×</button>
-            <img class="confirmation-icon"
-                src="./assets/icons/car.svg" alt="Delivery car">
-            <h2>Order confirmed!</h2>
+            <button class="confirmation-close" type="button"
+                onclick="closeOrderConfirmation()" aria-label="Close">×</button>
+            <img class="confirmation-icon" src="./assets/icons/car.svg" alt="Delivery car">
+            <h3>Order confirmed!</h3>
             <p>Your food is on the way!</p>
         </div>
     `;
