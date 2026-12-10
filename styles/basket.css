@@ -1,6 +1,8 @@
 .shop-container {
     position: relative;
     width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
 }
 
 .basket-wrapper {
@@ -27,7 +29,9 @@
     padding: 60px 30px;
 
     box-sizing: border-box;
-    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
     text-align: center;
 }
 
@@ -67,6 +71,15 @@
 
 #basket-content {
     width: 100%;
+    min-height: 0;
+    flex: 1;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.basket h2,
+#basket-summary {
+    flex-shrink: 0;
 }
 
 .basket-item {
