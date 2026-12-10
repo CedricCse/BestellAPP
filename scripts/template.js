@@ -118,3 +118,16 @@ function getOrderConfirmationTemplate() {
         </div>
     `;
 }
+
+function getMobileConfirmationTemplate() {
+    return `
+        <div class="mobile-confirmation" role="dialog" aria-modal="true"
+            aria-label="Order confirmed">
+            <button class="confirmation-close"
+                onclick="closeOrderConfirmation()" aria-label="Close">×</button>
+            <div class="confirmation-icon">🚚</div>
+            <h2>Order confirmed!</h2>
+            <p>Your food is on the way!</p>
+        </div>
+    `;
+}
