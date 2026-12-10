@@ -6,6 +6,7 @@ function init() {
     renderFoods('pizza-content', pizzas);
     renderFoods('salad-content', salads);
     renderBasket();
+    window.addEventListener('resize', checkWindowSize);
 }
 
 function renderFoods(contentId, foods) {
@@ -184,5 +185,3 @@ function restoreBasketItem(item) {
         createBasketFood(food, item.amount);
     }
 }
-
-window.addEventListener('resize', checkWindowSize);
