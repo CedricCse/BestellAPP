@@ -458,14 +458,14 @@
         width: calc(100% - 30px);
         max-width: 500px;
 
-        height: auto;
-        min-height: 400px;
+        height: 90dvh;
+        min-height: 0;
         max-height: 90dvh;
 
         padding: 45px 25px 30px;
 
         border-radius: 25px;
-        overflow-y: auto;
+        overflow: hidden;
     }
 
     .close-basket-button {
@@ -764,4 +764,11 @@
     .footer-content {
         font-size: 0.8125rem;
     }
+}
+@media (max-height: 600px) {
+    .basket, .basket-wrapper.basket-open .basket { padding: 28px 15px 12px; }
+    .basket h2 { margin-bottom: 8px; font-size: 1.5rem; }
+    .basket-summary { gap: 4px; margin-top: 8px; }
+    .basket-total { padding-top: 5px; }
+    .order-button { margin-top: 5px; padding: 5px 10px; }
 }
