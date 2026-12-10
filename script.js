@@ -120,11 +120,21 @@ function placeOrder() {
 }
 
 function showOrderConfirmation() {
-    document.querySelector('.empty-basket').style.display = 'none';
-    document.getElementById('basket-content').innerHTML = getOrderConfirmationTemplate();
+    if (window.innerWidth <= 768) {
+        toggleMobileBasket(false);
+        document.getElementById('order-overlay').innerHTML =
+            getMobileConfirmationTemplate();
+        document.getElementById('order-overlay').classList.add('active');
+        document.body.classList.add('basket-is-open');
+    } else {
+        document.querySelector('.empty-basket').style.display = 'none';
+        document.getElementById('basket-content').innerHTML =
+            getOrderConfirmationTemplate();
+    }
 }
 
 function closeOrderConfirmation() {
+    document.getElementById('order-overlay').classList.remove('active');
     renderBasket();
     toggleMobileBasket(false);
 }
