@@ -85,7 +85,7 @@
             <aside class="basket">
 
                 <button class="close-basket-button"
-                    onclick="closeMobileBasket()"
+                    onclick="toggleMobileBasket(false)"
                     aria-label="Close basket">
                     &times;
                 </button>
@@ -104,6 +104,7 @@
                 </div>
 
                 <div id="basket-content"></div>
+                <div id="basket-summary"></div>
 
             </aside>
 
@@ -204,7 +205,7 @@
         <button type="button"
             id="mobile-basket-button"
             aria-label="Open basket"
-            onclick="openMobileBasket()">
+            onclick="toggleMobileBasket(true)">
 
             <svg viewBox="0 0 24 24"
                 fill="none"
