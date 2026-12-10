@@ -380,3 +380,20 @@
 .footer-content a:hover {
     text-decoration: underline;
 }
+
+.pizza-info,
+.salad-info {
+    position: relative;
+    isolation: isolate;
+}
+
+.pizza-info::before,
+.salad-info::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(231, 108, 31, 1);
+    box-shadow: 0 0 0 100vmax rgba(231, 108, 31, 1);
+    clip-path: inset(0 -100vmax);
+    z-index: -1;
+}
