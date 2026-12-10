@@ -121,11 +121,11 @@ function getOrderConfirmationTemplate() {
 
 function getMobileConfirmationTemplate() {
     return `
-        <div class="mobile-confirmation" role="dialog" aria-modal="true"
-            aria-label="Order confirmed">
+        <div class="mobile-confirmation" role="dialog" aria-modal="true">
             <button class="confirmation-close"
-                onclick="closeOrderConfirmation()" aria-label="Close">×</button>
-            <div class="confirmation-icon">🚚</div>
+                onclick="closeOrderConfirmation()">×</button>
+            <img class="confirmation-icon"
+                src="./assets/icons/car.svg" alt="Delivery car">
             <h2>Order confirmed!</h2>
             <p>Your food is on the way!</p>
         </div>
